@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  freepik2api:
+    build: .
+    container_name: freepik2api
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - COOKIE=${COOKIE}
+      - USER_ID=${USER_ID}
+    restart: unless-stopped
