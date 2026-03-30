@@ -1,0 +1,16 @@
+{
+  "name": "freepik2api",
+  "version": "1.0.0",
+  "description": "Freepik AI Image Generator reverse proxy - cookie-based API server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["freepik", "ai", "image-generation", "reverse-proxy", "api"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "node-fetch": "^2.7.0"
+  }
+}
